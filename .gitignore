@@ -1,0 +1,8 @@
+# Python virtual environment (if you have one)
+venv/
+
+# Hugging Face model cache
+TranslatorProject/hf_cache/
+
+# macOS specific files
+.DS_Store
